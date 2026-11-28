@@ -1,27 +1,106 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Techno Fries — Coming Soon</title>
-    <script src="https://cdn.tailwindcss.com"></script>
-  </head>
-  <body
-    class="bg-black text-white min-h-screen flex items-center justify-center font-mono"
-  >
-    <div class="text-center px-6">
-      <h1 class="text-3xl md:text-4xl font-bold mb-8 lowercase font-mono">
-        techno fries
-      </h1>
-
-      <!-- kept loading indicator -->
-      <div class="space-x-2 flex justify-center mb-8">
-        <span class="h-2 w-8 bg-gray-700 animate-pulse"></span>
-        <span class="h-2 w-4 bg-gray-600 animate-pulse"></span>
-        <span class="h-2 w-6 bg-gray-500 animate-pulse"></span>
-      </div>
-
-      <p class="text-lg text-gray-400 uppercase tracking-widest">Coming Soon</p>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f4f2e9">
+  <meta name="description" content="Techno Fries is a Brooklyn DJ collective throwing house and techno parties and providing DJs, sound, lighting, and event production.">
+  <meta property="og:title" content="Techno Fries — Brooklyn parties & production">
+  <meta property="og:description" content="Independent house and techno parties in Brooklyn. DJs, sound, lighting, and production for your next event.">
+  <meta property="og:type" content="website">
+  <title>Techno Fries — Brooklyn parties &amp; production</title>
+  <link rel="icon" href="assets/favicon.png" type="image/png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body id="top">
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="masthead">
+    <div class="wrap nav-inner">
+      <a class="wordmark" href="#top" aria-label="Techno Fries home"><img src="assets/favicon.png" alt="" width="31" height="31">techno fries</a>
+      <nav aria-label="Main navigation">
+        <a href="#parties">Parties</a>
+        <a href="#production">Production</a>
+        <a class="nav-book" href="#bookings">Bookings</a>
+      </nav>
     </div>
-  </body>
+  </header>
+  <main id="main">
+    <section class="hero wrap" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="cross" aria-hidden="true"></span> Brooklyn, New York</p>
+        <h1 id="hero-title">techno<br><span>fries</span></h1>
+        <p class="intro">We’re a Brooklyn DJ collective throwing house and techno parties. We bring the DJs, sound, and lights to yours, too.</p>
+        <a class="button" href="#parties">Explore the parties</a>
+      </div>
+      <div class="record-art" aria-hidden="true">
+        <img src="assets/record.webp" alt="" width="1260" height="960" fetchpriority="high">
+        <i class="corner nw"></i><i class="corner ne"></i><i class="corner sw"></i><i class="corner se"></i>
+      </div>
+    </section>
+    <section id="parties" class="parties" aria-labelledby="parties-title">
+      <div class="wrap">
+        <div class="section-head">
+          <h2 id="parties-title">Selected parties</h2>
+          <a class="underlink" href="https://ra.co/promoters/169821">Find us on Resident Advisor</a>
+        </div>
+        <div class="party-grid">
+          <article>
+            <a class="party-link" href="https://ra.co/events/2484203">
+              <div class="art hot-art" aria-hidden="true"><div class="screen-sun"></div><div class="hot-lines"><b>HOT</b><b>STUFF</b></div><small>crowdpleaser × techno fries</small></div>
+              <p class="date"><time datetime="2026-07-25">25 Jul 2026</time> / telos.haus</p>
+              <h3>Hot Stuff</h3>
+            </a>
+            <p>A summer party with crowdpleaser across the patio and the Steam Room at telos.haus.</p>
+          </article>
+          <article>
+            <a class="party-link" href="https://partiful.com/e/LtJ1AvDePaxnOX4WsAXX" aria-label="For Your Ears Only on Partiful">
+              <div class="art jewel"><img src="assets/for-your-ears-only.webp" width="800" height="728" loading="lazy" alt="A red mixtape sleeve with cut-paper lettering in a clear CD case"></div>
+              <p class="date"><time datetime="2026-02-14">14 Feb 2026</time> / Valentine’s Day</p>
+              <h3>For Your Ears Only</h3>
+            </a>
+            <p>A Valentine’s session with DJ Durtystuf, KT//GRL, measuring cups, and ravecoat.</p>
+          </article>
+          <article>
+            <a class="party-link" href="https://ra.co/events/2326356">
+              <div class="art"><img src="assets/reflect.webp" width="800" height="800" loading="lazy" alt="REFLECT flyer with a glowing CRT television tuned to static"></div>
+              <p class="date"><time datetime="2025-12-31">31 Dec 2025</time> / East Williamsburg</p>
+              <h3>REFLECT</h3>
+            </a>
+            <p>Seven DJs took a warehouse off the Grand Street L through the countdown and into the new year.</p>
+          </article>
+        </div>
+        <div class="more-nights">
+          <span class="eyebrow">More nights</span>
+          <a href="https://ra.co/events/2397438">Good Friday <small>03 Apr 2026</small></a>
+          <a href="https://ra.co/events/2382204">Acid Night at Alphaville <small>06 Mar 2026</small></a>
+        </div>
+      </div>
+    </section>
+    <section class="production wrap" id="production" aria-labelledby="production-title">
+      <div class="production-intro">
+        <p class="eyebrow"><span class="cross" aria-hidden="true"></span> Event production</p>
+        <h2 id="production-title">For your<br><em>party.</em></h2>
+        <p>Book a DJ, bring us in for sound and lighting, or have our crew put the whole night together.</p>
+      </div>
+      <dl class="services">
+        <div><dt>DJs &amp; programming</dt><dd>House and techno sets on vinyl and CDJs. We can play the night ourselves or book a lineup around it.</dd></div>
+        <div><dt>Sound &amp; lighting</dt><dd>We bring and set up our own PA, subwoofer, DJ booth, and lighting to suit your room and dance floor.</dd></div>
+        <div><dt>Venues &amp; logistics</dt><dd>We coordinate venue bookings, security, and bar staff, from the first walkthrough to load-out.</dd></div>
+      </dl>
+    </section>
+    <section class="booking" id="bookings" aria-labelledby="bookings-title">
+      <div class="wrap booking-inner">
+        <div><h2 id="bookings-title">Bookings</h2><p>For venue partnerships, DJ sets, and event production.</p></div>
+        <a class="booking-email" href="mailto:booking@technofries.com">booking@technofries.com</a>
+      </div>
+    </section>
+  </main>
+  <footer class="wrap footer">
+    <span class="footer-brand"><img src="assets/brand.webp" alt="" width="48" height="48">Techno Fries LLC · Brooklyn, NY</span>
+    <div class="social-links">
+      <a href="https://www.instagram.com/techno.fries/">Instagram @techno.fries</a>
+      <a href="https://www.youtube.com/@technofries">YouTube @technofries</a>
+    </div>
+  </footer>
+</body>
 </html>
