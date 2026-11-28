@@ -49,11 +49,7 @@ h2 { font-size: clamp(2.7rem, 5.1vw, 5rem); line-height: .94; letter-spacing: -.
 .art img { width: 100%; height: 100%; object-fit: cover; }
 .jewel { background: #d8d6cb; padding: 5%; display: grid; place-items: center; }
 .jewel img { height: auto; box-shadow: 2px 4px 6px #0005; transform: rotate(-3deg); }
-.hot-art { isolation: isolate; position: relative; padding: 6%; background: #ff7335; color: #1b140c; display: flex; flex-direction: column; justify-content: space-between; container-type: inline-size; }
-.screen-sun { position: absolute; inset: -21% -49% -9% 15%; z-index: -1; border-radius: 50%; background: radial-gradient(#ff7034 24%,transparent 30%) 0 0/5px 5px, repeating-radial-gradient(ellipse at 50% 52%, #ffc931 0 8%, #171811 8.3% 9.5%); transform: rotate(-24deg); }
-.hot-lines { display: flex; flex-direction: column; align-items: start; margin: auto 0; transform: rotate(-8deg) skew(-8deg); }
-.hot-lines b { font-family: Impact, "Arial Narrow", var(--sans); font-size: clamp(3rem, 6vw, 7rem); font-size: 29cqw; font-weight: 1000; letter-spacing: -.08em; line-height: .82; text-shadow: 2px 2px #ffb444; }
-.hot-art small { align-self: flex-start; font: 700 .75rem/1.2 var(--mono); background: var(--ink); color: var(--paper); padding: .35rem .45rem; }
+.hot-art img { object-fit: contain; }
 .date { color: #bbbdb2; margin: 1.3rem 0 .45rem; font-size: .78rem; }
 h3 { font-size: clamp(1.65rem, 2.45vw, 2.75rem); font-weight: 700; letter-spacing: -.06em; line-height: 1.05; }
 .party-grid article > p { margin-top: .7rem; color: #d5d5ca; max-width: 39ch; font-size: 1rem; line-height: 1.5; }
